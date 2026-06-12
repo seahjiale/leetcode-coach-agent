@@ -1,0 +1,39 @@
+{
+  "default": {
+    "user_id": "default",
+    "skill_scores": {
+      "Arrays": 60,
+      "Strings": 56,
+      "Hash Maps": 50,
+      "Linked Lists": 40,
+      "Trees": 36,
+      "Graphs": 30,
+      "Dynamic Programming": 25,
+      "Binary Search": 45,
+      "Sliding Window": 36,
+      "Backtracking": 30,
+      "Greedy": 40,
+      "Heap/Priority Queue": 35
+    },
+    "solved_problems": [],
+    "attempted_problems": [
+      "LeetCode problem: longest substring."
+    ],
+    "failed_problems": [],
+    "topics_practiced": [
+      "Strings",
+      "Trees",
+      "Sliding Window"
+    ],
+    "topics_mastered": [],
+    "recent_activity": [
+      {
+        "title": "LeetCode problem: longest substring.",
+        "difficulty": "Medium",
+        "outcome": "attempted",
+        "timestamp": "recently"
+      }
+    ],
+    "common_mistakes": []
+  }
+}

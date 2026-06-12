@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeetCode Coach</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/ui/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-card">
+        <div>
+          <p class="eyebrow">LeetCode Practice Studio</p>
+          <h1>LeetCode Coach</h1>
+          <p class="lead">
+            A focused coaching assistant for LeetCode practice. Select a problem, review the prompt,
+            and get guided hints to help you think through the solution.
+          </p>
+        </div>
+      </header>
+
+      <main class="grid-layout">
+        <section class="panel form-panel">
+          <div class="panel-header">
+            <div>
+              <p class="section-label">Demo form</p>
+              <h2>Ask for help</h2>
+            </div>
+            <span class="status-chip" id="statusChip">Ready</span>
+          </div>
+
+          <label>
+            LeetCode question
+            <input
+              id="problemLookup"
+              type="text"
+              list="leetcodeQuestionList"
+              placeholder="Type a title or number, or pick one from the dropdown"
+            />
+            <datalist id="leetcodeQuestionList">
+              <option value="1. Two Sum"></option>
+              <option value="2. Add Two Numbers"></option>
+              <option value="3. Longest Substring Without Repeating Characters"></option>
+              <option value="4. Median of Two Sorted Arrays"></option>
+              <option value="5. Longest Palindromic Substring"></option>
+              <option value="6. Zigzag Conversion"></option>
+              <option value="7. Reverse Integer"></option>
+              <option value="8. String to Integer (atoi)"></option>
+              <option value="9. Palindrome Number"></option>
+              <option value="10. Regular Expression Matching"></option>
+              <option value="11. Container With Most Water"></option>
+              <option value="12. Integer to Roman"></option>
+              <option value="13. Roman to Integer"></option>
+              <option value="14. Longest Common Prefix"></option>
+              <option value="15. 3Sum"></option>
+              <option value="16. 3Sum Closest"></option>
+              <option value="17. Letter Combinations of a Phone Number"></option>
+              <option value="19. Remove Nth Node From End of List"></option>
+              <option value="20. Valid Parentheses"></option>
+              <option value="21. Merge Two Sorted Lists"></option>
+              <option value="22. Generate Parentheses"></option>
+              <option value="23. Merge k Sorted Lists"></option>
+              <option value="26. Remove Duplicates from Sorted Array"></option>
+              <option value="27. Remove Element"></option>
+              <option value="28. Implement strStr"></option>
+              <option value="29. Divide Two Integers"></option>
+              <option value="31. Next Permutation"></option>
+              <option value="33. Search in Rotated Sorted Array"></option>
+              <option value="34. Find First and Last Position of Element in Sorted Array"></option>
+              <option value="35. Search Insert Position"></option>
+              <option value="36. Valid Sudoku"></option>
+              <option value="39. Combination Sum"></option>
+              <option value="40. Combination Sum II"></option>
+              <option value="42. Trapping Rain Water"></option>
+              <option value="45. Jump Game II"></option>
+              <option value="46. Permutations"></option>
+              <option value="48. Rotate Image"></option>
+              <option value="49. Group Anagrams"></option>
+              <option value="50. Pow(x, n)"></option>
+              <option value="53. Maximum Subarray"></option>
+              <option value="54. Spiral Matrix"></option>
+              <option value="55. Jump Game"></option>
+              <option value="56. Merge Intervals"></option>
+              <option value="62. Unique Paths"></option>
+              <option value="64. Minimum Path Sum"></option>
+              <option value="70. Climbing Stairs"></option>
+              <option value="73. Set Matrix Zeroes"></option>
+              <option value="75. Sort Colors"></option>
+              <option value="76. Minimum Window Substring"></option>
+              <option value="78. Subsets"></option>
+              <option value="79. Word Search"></option>
+              <option value="88. Merge Sorted Array"></option>
+              <option value="94. Binary Tree Inorder Traversal"></option>
+              <option value="98. Validate Binary Search Tree"></option>
+              <option value="104. Maximum Depth of Binary Tree"></option>
+              <option value="121. Best Time to Buy and Sell Stock"></option>
+              <option value="125. Valid Palindrome"></option>
+              <option value="136. Single Number"></option>
+              <option value="141. Linked List Cycle"></option>
+              <option value="152. Maximum Product Subarray"></option>
+              <option value="153. Find Minimum in Rotated Sorted Array"></option>
+              <option value="169. Majority Element"></option>
+              <option value="198. House Robber"></option>
+              <option value="206. Reverse Linked List"></option>
+              <option value="217. Contains Duplicate"></option>
+              <option value="238. Product of Array Except Self"></option>
+              <option value="242. Valid Anagram"></option>
+              <option value="268. Missing Number"></option>
+              <option value="300. Longest Increasing Subsequence"></option>
+              <option value="322. Coin Change"></option>
+              <option value="347. Top K Frequent Elements"></option>
+              <option value="424. Longest Repeating Character Replacement"></option>
+              <option value="509. Fibonacci Number"></option>
+              <option value="6. Zigzag Conversion"></option>
+              <option value="7. Reverse Integer"></option>
+              <option value="8. String to Integer (atoi)"></option>
+              <option value="9. Palindrome Number"></option>
+              <option value="10. Regular Expression Matching"></option>
+              <option value="11. Container With Most Water"></option>
+              <option value="12. Integer to Roman"></option>
+              <option value="13. Roman to Integer"></option>
+              <option value="14. Longest Common Prefix"></option>
+              <option value="15. 3Sum"></option>
+              <option value="16. 3Sum Closest"></option>
+              <option value="17. Letter Combinations of a Phone Number"></option>
+              <option value="19. Remove Nth Node From End of List"></option>
+              <option value="20. Valid Parentheses"></option>
+              <option value="21. Merge Two Sorted Lists"></option>
+              <option value="22. Generate Parentheses"></option>
+              <option value="23. Merge k Sorted Lists"></option>
+              <option value="26. Remove Duplicates from Sorted Array"></option>
+              <option value="27. Remove Element"></option>
+              <option value="28. Implement strStr"></option>
+              <option value="29. Divide Two Integers"></option>
+              <option value="31. Next Permutation"></option>
+              <option value="33. Search in Rotated Sorted Array"></option>
+              <option value="34. Find First and Last Position of Element in Sorted Array"></option>
+              <option value="35. Search Insert Position"></option>
+              <option value="36. Valid Sudoku"></option>
+              <option value="39. Combination Sum"></option>
+              <option value="40. Combination Sum II"></option>
+              <option value="42. Trapping Rain Water"></option>
+              <option value="45. Jump Game II"></option>
+              <option value="46. Permutations"></option>
+              <option value="48. Rotate Image"></option>
+              <option value="49. Group Anagrams"></option>
+              <option value="50. Pow(x, n)"></option>
+              <option value="53. Maximum Subarray"></option>
+              <option value="54. Spiral Matrix"></option>
+              <option value="55. Jump Game"></option>
+              <option value="56. Merge Intervals"></option>
+              <option value="62. Unique Paths"></option>
+              <option value="64. Minimum Path Sum"></option>
+              <option value="70. Climbing Stairs"></option>
+              <option value="73. Set Matrix Zeroes"></option>
+              <option value="75. Sort Colors"></option>
+              <option value="76. Minimum Window Substring"></option>
+              <option value="78. Subsets"></option>
+              <option value="79. Word Search"></option>
+              <option value="88. Merge Sorted Array"></option>
+              <option value="94. Binary Tree Inorder Traversal"></option>
+              <option value="98. Validate Binary Search Tree"></option>
+              <option value="104. Maximum Depth of Binary Tree"></option>
+              <option value="121. Best Time to Buy and Sell Stock"></option>
+              <option value="125. Valid Palindrome"></option>
+              <option value="136. Single Number"></option>
+              <option value="141. Linked List Cycle"></option>
+              <option value="152. Maximum Product Subarray"></option>
+              <option value="153. Find Minimum in Rotated Sorted Array"></option>
+              <option value="169. Majority Element"></option>
+              <option value="198. House Robber"></option>
+              <option value="206. Reverse Linked List"></option>
+              <option value="217. Contains Duplicate"></option>
+              <option value="238. Product of Array Except Self"></option>
+              <option value="242. Valid Anagram"></option>
+              <option value="268. Missing Number"></option>
+              <option value="300. Longest Increasing Subsequence"></option>
+              <option value="322. Coin Change"></option>
+              <option value="347. Top K Frequent Elements"></option>
+              <option value="424. Longest Repeating Character Replacement"></option>
+              <option value="509. Fibonacci Number"></option>
+            </datalist>
+          </label>
+
+          <p class="search-hint">Choose or type a LeetCode question here. The problem statement box below will fill in automatically.</p>
+
+          <label>
+            Problem statement
+            <textarea id="problemInput" rows="7" placeholder="This is the real problem context the coach reads. It will be filled automatically from your selected question."></textarea>
+          </label>
+
+          <label>
+            Your current code
+            <textarea id="codeInput" rows="6" placeholder="Optional: paste what you have so far..."></textarea>
+          </label>
+
+          <div class="row-grid">
+            <label>
+              Hint level
+              <select id="hintLevelInput">
+                <option value="1">1 — conceptual nudge</option>
+                <option value="2">2 — approach</option>
+                <option value="3">3 — pseudocode</option>
+                <option value="4" selected>4 — near-solution</option>
+              </select>
+            </label>
+
+            <label>
+              Optional question
+              <input id="questionInput" type="text" placeholder="Anything specific you want help with?" />
+            </label>
+          </div>
+
+          <button id="askButton" class="primary-btn" type="button">Get a hint</button>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="panel-header">
+            <div>
+              <p class="section-label">Coach response</p>
+              <h2>AI-generated guidance</h2>
+            </div>
+          </div>
+
+          <div class="mini-cards">
+            <article class="mini-card">
+              <h3>Why this helps</h3>
+              <p>Hints are intentionally guided so you can learn the pattern instead of copying the answer.</p>
+            </article>
+            <article class="mini-card">
+              <h3>How to use it</h3>
+              <p>Try level 1 or 2 first, then ask for more detail if you get stuck.</p>
+            </article>
+          </div>
+
+          <div id="resultCard" class="result-card">
+            <p class="empty-state">Your hint will appear here once you submit the form.</p>
+          </div>
+
+          <div class="insight-grid">
+            <article class="insight-card">
+              <div class="panel-header compact-header">
+                <div>
+                  <p class="section-label">Analysis</p>
+                  <h2>Problem intelligence</h2>
+                </div>
+              </div>
+              <div id="analysisCard" class="insight-body">The agent will classify the problem, its patterns, and likely mistakes here.</div>
+            </article>
+
+            <article class="insight-card">
+              <div class="panel-header compact-header">
+                <div>
+                  <p class="section-label">Learning</p>
+                  <h2>Skill snapshot</h2>
+                </div>
+              </div>
+              <div id="profileCard" class="insight-body">Your mastery profile will update after each session.</div>
+            </article>
+          </div>
+
+          <article class="insight-card wide-card">
+            <div class="panel-header compact-header">
+              <div>
+                <p class="section-label">Recommendations</p>
+                <h2>Next practice suggestions</h2>
+              </div>
+            </div>
+            <div id="recommendationCard" class="insight-body">The recommendation engine will suggest the next best practice topics here.</div>
+          </article>
+
+          <button id="chatToggle" class="chat-fab" type="button" aria-label="Open chat assistant">💬</button>
+
+          <div id="chatPanel" class="chat-popup" aria-hidden="true">
+            <div class="chat-popup-header">
+              <div>
+                <p class="section-label">Assistant</p>
+                <h2>Ask follow-up questions</h2>
+              </div>
+              <button id="chatClose" class="ghost-btn chat-close-btn" type="button" aria-label="Close chat">×</button>
+            </div>
+            <div id="chatMessages" class="chat-messages">
+              <article class="chat-bubble coach">Try: “Why is this a two-pointer problem?” or “Can you explain the time complexity?”</article>
+            </div>
+            <div class="chat-input-row">
+              <input id="chatInput" type="text" placeholder="Ask the coach something specific..." />
+              <button id="chatButton" class="primary-btn chat-btn" type="button">Send</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/ui/app.js"></script>
+  </body>
+</html>

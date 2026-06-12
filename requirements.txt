@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+azure-ai-inference
+python-dotenv
+pydantic
+requests
+httpx
+httpx2
